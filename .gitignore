@@ -1,0 +1,22 @@
+# 大素材 & 成片,不进 git
+raw/
+segments/
+assets/
+output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+
+# 保留目录占位
+!**/.gitkeep
+
+# Remotion / node
+remotion/node_modules/
+node_modules/
+.DS_Store
+
+# 别把密钥提交上去
+.env
